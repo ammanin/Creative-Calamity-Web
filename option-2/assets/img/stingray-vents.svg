@@ -1,0 +1,5 @@
+<svg viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+    <path d="M20 100 L60 20 L80 20 L40 100 Z" fill="#260C1A" opacity="0.1"/>
+    <path d="M50 100 L90 20 L110 20 L70 100 Z" fill="#260C1A" opacity="0.1"/>
+    <path d="M80 100 L120 20 L140 20 L100 100 Z" fill="#260C1A" opacity="0.1"/>
+  </svg>

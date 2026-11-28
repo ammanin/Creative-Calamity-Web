@@ -1,0 +1,13 @@
+<svg viewBox="0 0 400 40" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#260C1A"/>
+        <stop offset="45%" stop-color="#260C1A"/>
+        <stop offset="50%" stop-color="#F7F7FF"/>
+        <stop offset="55%" stop-color="#260C1A"/>
+        <stop offset="100%" stop-color="#260C1A"/>
+      </linearGradient>
+    </defs>
+    <rect x="0" y="18" width="300" height="4" rx="2" fill="url(#chrome)"/>
+    <circle cx="315" cy="20" r="6" fill="#FC5E5E"/>
+  </svg>
